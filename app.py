@@ -100,7 +100,7 @@ with st.sidebar:
         try:
             with st.spinner("Initializing agent..."):
                 llm = ChatGroq(
-                    model="qwen/qwen3-32b", temperature=0)
+                    model="qwen/qwen3.8-27b", temperature=0)
 
                 toolkit = SQLDatabaseToolkit(
                     db=st.session_state.my_db, llm=llm)
